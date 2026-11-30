@@ -1,0 +1,73 @@
+{
+    "hero": {
+        "title": "Słonecznik (Sunflower)",
+        "subtitle": "Our first solar plane created using molds.",
+        "description": "Our first solar plane created using molds.",
+        "cta": "See the project"
+    },
+    "video": {
+        "title": "See behind the scenes of our work!",
+        "description": "See behind the scenes of Słonecznik's development and the team behind its progress."
+    },
+    "timeline": {
+        "title": "Milestones",
+        "description": "Follow the progress of our project",
+        "circleImageSrc": "/slonecznik/timeline/sunflower.svg",
+        "items": [
+            {
+                "date": "March 2026 - April 2026",
+                "title": "Literature review and analysis of solar wing manufacturing methods",
+                "description": "The project began with a search for information on tested and applied methods of manufacturing solar wings, particularly in the context of their aerodynamic efficiency and production capabilities. Special attention was paid to the methods of manufacturing wings in molds, which turned out to be a less popular approach.",
+                "imageSrc": "/slonecznik/timeline/pomysl_crop.jpg"
+            },
+            {
+                "date": "May 2026 - June 2026",
+                "title": "Experiments on various methods of manufacturing solar wings",
+                "description": "At this stage of the project, molds were milled for wing fragments. Core samples and hollow samples were made and compared.",
+                "imageSrc": "/slonecznik/timeline/frezarka.jpg"
+            },
+            {
+                "date": "July 2026 - August 2026",
+                "title": "Optimization of energy consumption during onboard calculations",
+                "description": "While preparing the team to participate in the SUAS 2026 competition with the improved Rico plane, the Słonecznik team conducted work on optimizing energy consumption during onboard calculations. To this end, the team analyzed various algorithms and computational methods to find the most efficient solutions.",
+                "imageSrc": "/slonecznik/timeline/optymalizacja.jpg"
+            },
+            {
+                "date": "September 2026 - October 2026",
+                "title": "Project assumptions and aerodynamic analysis",
+                "description": "The project assumptions were established, including wing dimensions, fuselage length, tail shape, and solar panel placement. The team also conducted an aerodynamic analysis to optimize the plane for the best performance and energy efficiency.",
+                "imageSrc": "/slonecznik/timeline/aero.jpeg"
+            },
+            {
+                "date": "September 2026 - November 2026",
+                "title": "Research station",
+                "description": "The Słonecznik team designed and then built a research station to test the efficiency of solar panels in order to check their performance before and after lamination.",
+                "imageSrc": "/slonecznik/timeline/Stanowisko.png"
+            },
+            {
+                "date": "October 2026 - November 2026",
+                "title": "Manufacturing of solar wing samples",
+                "description": "The team manufactured and analyzed several samples of solar wings made in molds in terms of appropriate insulation and resistance to vacuum and compression for core samples. Current-voltage tests were performed under daylight conditions, as well as in a specialized laboratory and using a research station.",
+                "imageSrc": "/slonecznik/timeline/probki.png"
+            },
+            {
+                "date": "November 2026",
+                "title": "Analysis of initial results and presentation of findings at a scientific conference",
+                "description": "The preliminary results were analyzed and summarized. A paper describing the most important achievements and conclusions from the work on Słonecznik was prepared and presented at the EFE 2026 scientific conference.",
+                "imageSrc": "/slonecznik/timeline/wykres.png"
+            }
+        ]
+    },
+    "financing": {
+        "title": "Financing",
+        "description": "The project is financed from state budget funds, granted by the Minister of Science and Higher Education under the Program 'Student Scientific Circles Create Innovations'.",
+        "fundingAmountLabel": "Grant amount",
+        "fundingAmount": "70,000 PLN",
+        "totalCostLabel": "Total project cost",
+        "totalCost": "70,000 PLN",
+        "financingPeriodLabel": "Financing period",
+        "financingPeriod": "March 2026 - March 2027",
+        "logo": "/vitold/timeline/ministerstwo_en.png",
+        "altLogo": "Logo of the Ministry of Science and Higher Education"
+    }
+}

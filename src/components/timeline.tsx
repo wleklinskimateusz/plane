@@ -24,6 +24,7 @@ interface TimelineItemProps {
     path: string;
   }[];
   isLeft?: boolean;
+  circleImageSrc?: string;
 }
 
 const TimelineItem = ({
@@ -34,6 +35,7 @@ const TimelineItem = ({
   videoSrc,
   additionalMedia,
   isLeft,
+  circleImageSrc,
 }: TimelineItemProps) => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
@@ -87,15 +89,31 @@ const TimelineItem = ({
       </motion.div>
 
       {/* Timeline center - hidden on mobile */}
-      <div className="relative hidden h-full w-16 items-center justify-center md:flex">
-        <div className="absolute left-1/2 h-full w-0.5 -translate-x-1/2 border-l-2 border-dashed border-blue-200" />
-        <motion.div
-          className="absolute top-[calc(50%-0.5rem)] left-1/2 z-10 h-4 w-4 -translate-x-1/2 rounded-full bg-blue-600 ring-4 ring-blue-100"
-          initial={{ scale: 0 }}
-          animate={{ scale: isInView ? 1 : 0 }}
-          transition={{ duration: 0.4 }}
-        />
-      </div>
+      {circleImageSrc ? (
+        <div className="relative hidden h-full w-16 items-center justify-center md:flex">
+          <div className="absolute left-1/2 h-full w-0.5 -translate-x-1/2 border-l-2 border-dashed border-blue-200" />
+          <motion.div className="absolute top-[calc(50%-0.5rem)] left-1/2 z-10 h-8 w-8 -translate-x-1/2"
+            initial={{ scale: 0 }}
+            animate={{ scale: isInView ? 1 : 0 }}
+            transition={{ duration: 0.4 }}>
+            <img
+              src={circleImageSrc}
+              alt="Timeline"
+              className="object-contain"
+            />
+          </motion.div>
+        </div>
+      ) : (
+        <div className="relative hidden h-full w-16 items-center justify-center md:flex">
+          <div className="absolute left-1/2 h-full w-0.5 -translate-x-1/2 border-l-2 border-dashed border-blue-200" />
+          <motion.div
+            className="absolute top-[calc(50%-0.5rem)] left-1/2 z-10 h-4 w-4 -translate-x-1/2 rounded-full bg-blue-600 ring-4 ring-blue-100"
+            initial={{ scale: 0 }}
+            animate={{ scale: isInView ? 1 : 0 }}
+            transition={{ duration: 0.4 }}
+          />
+        </div>
+      )}
 
       {/* Image */}
       <motion.div
@@ -134,9 +152,10 @@ interface TimelineProps {
   items: Array<Omit<TimelineItemProps, "isLeft">>;
   lineItemSrc?: string;
   lineItemRotate?: boolean;
+  circleImageSrc?: string;
 }
 
-export const Timeline = ({ items, lineItemSrc, lineItemRotate }: TimelineProps) => {
+export const Timeline = ({ items, lineItemSrc, lineItemRotate, circleImageSrc }: TimelineProps) => {
   const containerRef = useRef<HTMLDivElement>(null);
   const [containerHeight, setContainerHeight] = useState(0);
 
@@ -226,7 +245,7 @@ export const Timeline = ({ items, lineItemSrc, lineItemRotate }: TimelineProps) 
 
       {/* Timeline items */}
       {items.map((item, index) => (
-        <TimelineItem key={index} {...item} isLeft={index % 2 === 0} />
+        <TimelineItem key={index} {...item} isLeft={index % 2 === 0} circleImageSrc={circleImageSrc} />
       ))}
     </div>
   );

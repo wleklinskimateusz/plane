@@ -1,0 +1,73 @@
+{
+    "hero": {
+        "title": "Słonecznik",
+        "subtitle": "Nasz pierwszy samolot solarny tworzony przy użyciu form.",
+        "description": "Nasz pierwszy samolot solarny tworzony przy użyciu form.",
+        "cta": "Zobacz projekt"
+    },
+    "video": {
+        "title": "Zobacz kulisy naszych prac!",
+        "description": "Zobacz kulisy rozwoju Słonecznika i zespół, który stoi za jego rozwojem."
+    },
+    "timeline": {
+        "title": "Kamienie milowe",
+        "description": "Śledź postępy naszego projektu",
+        "circleImageSrc": "/slonecznik/timeline/sunflower.svg",
+        "items": [
+            {
+                "date": "marzec 2026 - kwiecień 2026",
+                "title": "Pomysł na Słonecznika. Przegląd literatury i analiza metod wytwarzania skrzydeł solarnych",
+                "description": "Projekt rozpoczął się od poszukiwania informacji na temat testowanych i stosowanych metod wytwarzania skrzydeł solarnych, szczególnie w kontekście ich wydajności aerodynamicznej i możliwości produkcyjnych. Szczególna uwaga została poświęcona metodom wytwarzania skrzydeł w formach, co okazało się mało popularnym podejściem.",
+                "imageSrc": "/slonecznik/timeline/pomysl_crop.jpg"
+            },
+            {
+                "date": "maj 2026 - czerwiec 2026",
+                "title": "Eksperymenty na różnych metodach wytwarzania skrzydeł solarnych",
+                "description": "W tym etapie projektu wyfrezowano formy na fragmenty skrzydeł. Wykonano i porównano próbki rdzeniowe oraz puste w środku.",
+                "imageSrc": "/slonecznik/timeline/frezarka.jpg"
+            },
+            {
+                "date": "lipiec 2026 - sierpień 2026",
+                "title": "Optymalizacja zużycia energii podczas obliczeń na pokładzie samolotu",
+                "description": "Podczas przygotowania zespołu do udziału w zawodach SUAS 2026 z usprawnionym samolotem Rico, zespół Słonecznika przeprowadził prace nad optymalizacją zużycia energii podczas obliczeń na pokładzie samolotu. W tym celu zespół przeanalizował różne algorytmy i metody obliczeniowe, aby znaleźć najbardziej efektywne rozwiązania.",
+                "imageSrc": "/slonecznik/timeline/optymalizacja.jpg"
+            },
+            {
+                "date": "wrzesień 2026 - październik 2026",
+                "title": "Założenia projektu i analiza aerodynamiczna",
+                "description": "Ustalone zostały założenia projektu, w tym wymiary skrzydeł, długość kadłuba, kształt statecznika i rozmieszczenie paneli solarnych. Zespół przeprowadził również analizę aerodynamiczną, aby zoptymalizować samolot pod jak najlepsze osiągi i efektywność energetyczną.",
+                "imageSrc": "/slonecznik/timeline/aero.jpeg"
+            },
+            {
+                "date": "wrzesień 2026 - listopad 2026",
+                "title": "Stanowisko badawcze",
+                "description": "Zespół Słonecznika zaprojektował, a następnie zbudował stanowisko badawcze do testowania sprawności paneli solarnych w celu sprawdzania ich wydajności przed i po laminowaniu.",
+                "imageSrc": "/slonecznik/timeline/Stanowisko.png"
+            },
+            {
+                "date": "październik 2026 - listopad 2026",
+                "title": "Wytworzenie próbek skrzydeł solarnych",
+                "description": "Zespół wytworzył i przeanalizował kilkanaście próbek skrzydeł solarnych wykonanych w formach pod kątem odpowiedniej ilości izolacji i odporności na działanie próżni oraz ściskania w przypadku próbek z rdzeniem. Wykonane zostały testy prądowo-napięciowe w warunkach światła dziennego, a także w specjalistycznym laboratorium i przy użyciu stanowiska badawczego.",
+                "imageSrc": "/slonecznik/timeline/probki.png"
+            },
+            {
+                "date": "listopad 2026",
+                "title": "Analiza pierwszych rezultatów i prezentacja wyników na konferencji naukowej",
+                "description": "Wstępnie uzyskane wyniki zostały przeanalizowane i podsumowane. Referat opisujący najważniejsze osiągnięcia i wnioski z prac nad Słonecznikiem został przygotowany i zaprezentowany na konferencji naukowej EFE 2026.",
+                "imageSrc": "/slonecznik/timeline/wykres.png"
+            }
+        ]
+    },
+    "financing": {
+        "title": "Finansowanie",
+        "description": "Projekt finansowany ze środków budżetu państwa, przyznanych przez Ministra Nauki i Szkolnictwa Wyższego w ramach Programu 'Studenckie koła naukowe tworzą innowacje'.",
+        "fundingAmountLabel": "Kwota dofinansowania",
+        "fundingAmount": "70 000 PLN",
+        "totalCostLabel": "Całkowity koszt projektu",
+        "totalCost": "70 000 PLN",
+        "financingPeriodLabel": "Okres finansowania",
+        "financingPeriod": "03.2026 - 03.2027",
+        "logo": "/vitold/timeline/ministerstwo_pl.png",
+        "altLogo": "Logo Ministerstwa Nauki i Szkolnictwa Wyższego"
+    }
+}
